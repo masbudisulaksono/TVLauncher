@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">NurBox TV</string>
+    <string name="home_subtitle">Set Top Box Launcher</string>
+    <string name="tab_home">Beranda</string>
+    <string name="tab_apps">Semua Aplikasi</string>
+    <string name="tab_tv_info">Info TV</string>
+    <string name="tab_settings">Pengaturan</string>
+    <string name="backsound_title">Backsound Beranda</string>
+    <string name="prayer_widget_title">Jadwal Sholat &amp; Hijriyah</string>
+    <string name="daily_doa_title">Do\'a Harian</string>
+    <string name="adzan_alert_title">Telah Masuk Waktu Sholat</string>
+</resources>
