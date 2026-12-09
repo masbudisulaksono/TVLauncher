@@ -1,0 +1,6 @@
+{
+  "name": "NurBox TV",
+  "description": "Android Set Top Box launcher with automatic home backsound, worldwide prayer schedule, Hijri calendar, automatic adzan, TV system monitor & cleaner, and rotating daily prayers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
